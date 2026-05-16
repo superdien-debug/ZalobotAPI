@@ -1,0 +1,18 @@
+name: zalo-platform
+label: Zalo
+kind: platform
+version: 1.0.0
+description: >
+  Zalo gateway adapter for Hermes Agent.
+  Connects to Zalo via Node.js local proxy (Zalo Bridge).
+author: Phoi
+requires_env: []
+optional_env:
+  - name: ZALO_ALLOWED_USERS
+    description: "Comma-separated Zalo user IDs allowed to talk to the bot"
+    prompt: "Allowed User IDs"
+    password: false
+  - name: ZALO_HOME_CHANNEL
+    description: "Channel/Group ID for cron / notification delivery"
+    prompt: "Home channel"
+    password: false
